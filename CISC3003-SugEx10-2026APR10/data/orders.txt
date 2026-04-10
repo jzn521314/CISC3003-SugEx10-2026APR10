@@ -1,0 +1,4 @@
+O001;C001;978-3-16-148410-0;Introduction to PHP;Programming
+O002;C001;978-0-12-345678-9;Web Development Basics;Web Design
+O003;C002;978-1-23-456789-0;Database Systems;Database
+O004;C003;978-4-56-789012-3;JavaScript Guide;Programming
